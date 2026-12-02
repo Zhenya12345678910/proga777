@@ -1,0 +1,12 @@
+package pokemon;
+
+import ru.ifmo.se.pokemon.*;
+import move.*;
+
+public final class Simisage extends Pansage {
+    public Simisage(String name, int level) {
+        super(name, level);
+        setStats(75, 98, 63, 98, 63, 101);
+        addMove(new FocusBlast());
+    }
+}
